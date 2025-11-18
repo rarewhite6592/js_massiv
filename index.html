@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var randomBodyParts = ["глаз", "попа", "палец"];
+        var randomAdjectives = ["дырявая", "толстая", "дурацкая"];
+        var randomWords = ["дятел", "выдра", "дубина", "мартышка", "мышь"];
+        var randomBodyPart = randomBodyParts[Math.floor(Math.random() * 3)];
+        var randomAdjective = randomAdjectives[Math.floor(Math.random() * 3)];
+        var randomWord = randomWords[Math.floor(Math.random() * 5)];
+        var randomInsult = "задание 1. У тебя " + randomBodyPart + " словно " + randomAdjective + " " + randomWord + "!!!"; randomInsult;
+        document.write(randomInsult)
+
+
+        var randomBodyParts1 = ["глаз", "попа", "палец", "нога", "голова"];
+        var randomAdjectives1 = ["дырявая", "толстая", "дурацкая", "вонючая", "кривая"];
+        var randomWords1 = ["глаз", "попа", "пальцы", "ноги", "голова"];
+        var randomWords11 = ["обезьяны", "мамонта", "горилы", "кенгуру", "единорога"];
+        var randomBodyPart1 = randomBodyParts1[Math.floor(Math.random() * 5)];
+        var randomAdjective1 = randomAdjectives1[Math.floor(Math.random() * 5)];
+        var randomWord1 = randomWords1[Math.floor(Math.random() * 5)];
+        var randomWord11 = randomWords11[Math.floor(Math.random() * 5)];
+        var randomInsult1 = " задание 2. У тебя " + randomBodyPart1 + " еще более " + randomAdjective1 + " чем " + randomWord1 + " у " + randomWord11;
+        document.write(randomInsult1)
+
+
+        var randomBodyParts = ["глаз", "попа", "палец"];
+        var randomAdjectives = ["дырявая", "толстая", "дурацкая"];
+        var randomWords = ["дятел", "выдра", "дубина", "мартышка", "мышь"];
+        var rnd = []
+        var randomBodyPart = randomBodyParts[Math.floor(Math.random() * 3)];
+        rnd.push(randomBodyPart)
+        var randomAdjective = randomAdjectives[Math.floor(Math.random() * 3)];
+        rnd.push(randomAdjective)
+        var randomWord = randomWords[Math.floor(Math.random() * 5)];
+        rnd.push(randomWord)
+        var randomInsult = rnd.join(' ');
+        document.write(" задание 3. " + randomInsult)
+
+        var tt = [3, 2, 1];
+        var nn = tt.join(' меньше, чем ')
+        document.write(' задание 4. ' + nn)
+
+
+
+    </script>
+
+
+</body>
+</html>
